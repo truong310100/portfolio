@@ -39,6 +39,22 @@ const companyProjects = [
     tech: "Node.js, React, MySQL, Redis, Elasticsearch, PM2, Grafana",
   },
   {
+    title: { vi: "Nền tảng AI và dữ liệu", en: "AI and data platform" },
+    time: { vi: "2026 đến nay", en: "2026 to now" },
+    description: {
+      vi: "Cổng dữ liệu nội bộ của tập đoàn: gom dữ liệu từ nhiều hệ thống, dựng báo cáo và cho AI truy vấn.",
+      en: "The group's internal data portal: it gathers data from many systems, builds reports and lets AI query them.",
+    },
+    contributions: [
+      { vi: "Phát triển chính phần backend bằng Go", en: "Main developer of the Go backend" },
+      { vi: "Dashboard tự dựng với hơn 40 loại biểu đồ", en: "Self-service dashboards with more than 40 chart types" },
+      { vi: "Engine chạy quy trình theo lịch và webhook để nạp dữ liệu", en: "A workflow engine that loads data on schedules and webhooks" },
+      { vi: "Phân quyền dữ liệu theo dự án và cây tổ chức", en: "Data permissions by project and organization tree" },
+      { vi: "Kết nối trợ lý AI qua máy chủ MCP", en: "AI assistant access through an MCP server" },
+    ],
+    tech: "Go, Next.js, SQL Server, Redis, MCP",
+  },
+  {
     title: { vi: "CRM chăm sóc khách hàng", en: "Customer care CRM" },
     time: { vi: "2025 đến nay", en: "2025 to now" },
     description: {
@@ -56,6 +72,21 @@ const companyProjects = [
     tech: "Node.js, React, SQL Server, Redis, BullMQ, Docker Swarm",
   },
   {
+    title: { vi: "Hệ thống gửi email hàng loạt", en: "Bulk email platform" },
+    time: "2025 – 2026",
+    description: {
+      vi: "Hệ thống nội bộ để các đơn vị soạn mẫu, gửi email theo danh sách và theo dõi kết quả, kết nối với CRM.",
+      en: "An internal system for units to design templates, email their lists and track results, connected to the CRM.",
+    },
+    contributions: [
+      { vi: "Phát triển toàn bộ giao diện và backend", en: "Built the whole interface and backend" },
+      { vi: "Gửi theo lô và hẹn giờ, có thể tạm dừng rồi gửi tiếp", en: "Batched and scheduled sending that can be paused and resumed" },
+      { vi: "Dịch vụ Go nhận kết quả gửi từ SendGrid để làm báo cáo", en: "A Go service that receives SendGrid delivery events for reporting" },
+      { vi: "Phân quyền theo vai trò và dự án", en: "Permissions by role and project" },
+    ],
+    tech: "Node.js, React, MySQL, Go, SendGrid",
+  },
+  {
     title: { vi: "Hệ thống sự kiện cho trường đại học", en: "University event platform" },
     time: "2025 – 2026",
     image: events,
@@ -66,26 +97,11 @@ const companyProjects = [
     contributions: [
       { vi: "Giữ chỗ bằng Redis để không vượt số lượng khi nhiều người đăng ký cùng lúc", en: "Reserved seats in Redis so events never overbook during sign-up rushes" },
       { vi: "Gửi email qua hàng đợi, không làm chậm lúc đăng ký", en: "Queued emails so they never slow down registration" },
+      { vi: "Trình tạo form đăng ký, đánh giá và khảo sát cho từng sự kiện", en: "Built a form builder for registration, feedback and surveys at each event" },
       { vi: "Trình thiết kế vé kéo thả và máy quét check-in", en: "Built a drag-and-drop ticket designer and check-in scanner" },
       { vi: "Dựng hạ tầng Docker Swarm, Nginx và GitLab CI, tự quay về bản cũ khi cập nhật lỗi", en: "Set up Docker Swarm, Nginx and GitLab CI, with automatic rollback when an update fails" },
     ],
     tech: "Next.js, TypeScript, Redis, BullMQ, Docker Swarm, Nginx",
-  },
-  {
-    title: { vi: "Nền tảng dữ liệu và báo cáo", en: "Data and reporting platform" },
-    time: { vi: "2026 đến nay", en: "2026 to now" },
-    description: {
-      vi: "Cổng dữ liệu nội bộ của tập đoàn: gom dữ liệu từ nhiều hệ thống, dựng báo cáo và cho AI truy vấn.",
-      en: "The group's internal data portal: it gathers data from many systems, builds reports and lets AI query them.",
-    },
-    contributions: [
-      { vi: "Phát triển chính phần backend bằng Go", en: "Main developer of the Go backend" },
-      { vi: "Dashboard tự dựng với hơn 40 loại biểu đồ", en: "Self-service dashboards with more than 40 chart types" },
-      { vi: "Engine chạy quy trình theo lịch và webhook để nạp dữ liệu", en: "A workflow engine that loads data on schedules and webhooks" },
-      { vi: "Phân quyền dữ liệu theo dự án và cây tổ chức", en: "Data permissions by project and organization tree" },
-      { vi: "Kết nối trợ lý AI qua máy chủ MCP", en: "AI assistant access through an MCP server" },
-    ],
-    tech: "Go, Next.js, SQL Server, Redis, MCP",
   },
 ];
 
@@ -189,7 +205,6 @@ const moreCompanyWork = [
       { text: { vi: "QR myU, tạo mã QR và liên kết rút gọn", en: "QR myU, QR codes and short links" }, link: "https://qr.myu.vn/" },
       { text: { vi: "Tạo ảnh đại diện theo sự kiện", en: "Event avatar maker" }, link: "https://avatar.hunghau.org/" },
       { text: { vi: "Phân tích tương tác Facebook của người dùng nội bộ", en: "Facebook engagement analytics for internal users" }, link: "https://social.myu.vn/" },
-      { text: { vi: "Gửi email hàng loạt theo danh sách và mẫu có sẵn", en: "Bulk email from uploaded lists and templates" } },
       { text: { vi: "Tra cứu văn bản hành chính đã ban hành", en: "Lookup for issued administrative documents" } },
       { text: { vi: "Tạo chữ ký email theo mẫu của từng đơn vị", en: "Email signatures from each unit's template" } },
       { text: { vi: "Ngày hội sinh viên: đăng ký, chia đội và bảng điểm", en: "Student festival: sign-up, teams and scoreboard" } },
