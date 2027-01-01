@@ -1,120 +1,56 @@
 {
-    "header": {
-      "summary": "Tóm tắt",
-      "skills": "Kỹ năng",
-      "working": "Kinh nghiệm",
-      "education": "Học vấn",
-      "additional": "Thông tin bổ sung",
-      "contact": "Liên hệ"
-    },
-    "summary": {
-      "title": "Tóm tắt",
-      "greeting": "Xin chào, tôi là",
-      "role": "Nhà phát triển Full Stack",
-      "description": "Xin chào, tôi là Nguyễn Lâm Trường, một nhà phát triển FullStack tận tâm với 2 năm kinh nghiệm trong JavaScript, chuyên về phát triển backend sử dụng React, Node.js, Express, và Sequelize, SQL, mySQL. Thành thạo thiết kế RESTful API và kiến trúc microservice. Có kỹ năng tối ưu hóa code để dễ đọc, tái sử dụng và mở rộng. Đam mê học hỏi liên tục và đóng góp vào môi trường chuyên nghiệp, năng động.",
-      "birthday": "Sinh nhật",
-      "phone": "Điện thoại",
-      "location": "Địa chỉ",
-      "address": "Thành phố Hồ Chí Minh, Việt Nam",
-      "downloadCV": "Tải CV"
-    },
-    "skills": {
-      "title": "Kỹ năng",
-      "programming": "Ngôn ngữ lập trình",
-      "backend": "Phát triển Backend",
-      "frontend": "Phát triển Frontend",
-      "databases": "Cơ sở dữ liệu",
-      "cloud": "Nền tảng đám mây",
-      "versionControl": "Quản lý phiên bản",
-      "apis": "APIs & Tích hợp"
-    },
-    "working": {
-      "title": "Kinh nghiệm làm việc",
-      "totalProjects": "Tổng số dự án",
-      "link": "Liên kết",
-      "view": "Xem"
-    },
-    "education": {
-      "title": "Học vấn",
-      "degree": "Bằng cấp",
-      "university": "Trường đại học"
-    },
-    "additional": {
-      "title": "Thông tin bổ sung",
-      "skills": {
-        "problemSolving": {
-          "title": "Giải quyết vấn đề",
-          "description": "Tư duy phân tích và phương pháp sáng tạo để tìm ra giải pháp hiệu quả cho các thách thức kỹ thuật phức tạp."
-        },
-        "timeManagement": {
-          "title": "Quản lý thời gian",
-          "description": "Kỹ năng lập kế hoạch và ưu tiên hiệu quả để đáp ứng deadline và quản lý nhiều dự án cùng lúc."
-        },
-        "teamwork": {
-          "title": "Làm việc nhóm",
-          "description": "Tinh thần hợp tác với kỹ năng giao tiếp tốt để làm việc hiệu quả trong môi trường đội nhóm đa dạng."
-        },
-        "communication": {
-          "title": "Giao tiếp",
-          "description": "Kỹ năng giao tiếp rõ ràng và hiệu quả cho việc viết tài liệu kỹ thuật và tương tác với các bên liên quan."
-        },
-        "dedication": {
-          "title": "Sự cống hiến",
-          "description": "Cam kết mạnh mẽ trong việc cung cấp công việc chất lượng cao và cải tiến liên tục trong mọi dự án."
-        },
-        "attention": {
-          "title": "Chú ý đến chi tiết",
-          "description": "Cách tiếp cận tỉ mỉ đối với chất lượng code, testing và đảm bảo các giải pháp phần mềm bền vững, dễ bảo trì."
-        }
-      },
-      "personalQualities": {
-        "title": "Phẩm chất cá nhân & Sở thích",
-        "strengths": "Điểm mạnh chính",
-        "interests": "Sở thích cá nhân",
-        "strength1": "Học nhanh và thích ứng với công nghệ mới",
-        "strength2": "Khả năng tư duy phân tích và logic mạnh mẽ",
-        "strength3": "Cách tiếp cận chủ động trong việc xác định và giải quyết vấn đề",
-        "strength4": "Cam kết với clean code và best practices",
-        "interest1": "Khám phá các công nghệ và framework web mới nổi",
-        "interest2": "Đóng góp vào các dự án mã nguồn mở",
-        "interest3": "Đọc blog công nghệ và cập nhật thông tin",
-        "interest4": "Xây dựng dự án cá nhân và thử nghiệm"
-      }
-    },
-    "contact": {
-      "title": "Liên hệ",
-      "social": {
-        "facebook": "Trang Facebook",
-        "instagram": "Trang Instagram",
-        "email": "Gửi Email",
-        "github": "Trang GitHub"
-      },
-      "form": {
-        "title": "Liên hệ với tôi",
-        "name": "Họ và tên",
-        "namePlaceholder": "Nhập họ và tên của bạn",
-        "email": "Địa chỉ email",
-        "emailPlaceholder": "Nhập địa chỉ email của bạn",
-        "subject": "Chủ đề",
-        "subjectPlaceholder": "Nhập chủ đề tin nhắn",
-        "message": "Tin nhắn",
-        "messagePlaceholder": "Nhập tin nhắn của bạn tại đây...",
-        "send": "Gửi tin nhắn",
-        "successMessage": "Tin nhắn của bạn đã được gửi thành công!",
-        "errorMessage": "Có lỗi xảy ra khi gửi tin nhắn. Vui lòng thử lại."
-      }
-    },
-    "footer": {
-      "rights": "Bảo lưu mọi quyền.",
-      "madeWith": "Được tạo với",
-      "and": "và",
-      "inVietnam": "tại Việt Nam",
-      "portfolio": "Portfolio cá nhân"
-    },
-    "common": {
-      "darkMode": "Chế độ tối",
-      "lightMode": "Chế độ sáng",
-      "language": "Ngôn ngữ"
-    }
+  "nav": {
+    "work": "Dự án",
+    "skills": "Kỹ năng",
+    "education": "Học vấn",
+    "contact": "Liên hệ",
+    "main": "Điều hướng chính"
+  },
+  "controls": {
+    "toDark": "Chuyển sang nền tối",
+    "toLight": "Chuyển sang nền sáng",
+    "language": "Switch to English",
+    "skip": "Bỏ qua, đến nội dung"
+  },
+  "hero": {
+    "role": "Backend Engineer tại TP. Hồ Chí Minh",
+    "intro": "Từ năm 2023, mình xây phần lõi cho các hệ thống thương mại điện tử, CRM, sự kiện và dữ liệu: API, thanh toán, hàng đợi, phân quyền. Mình cũng tự dựng máy chủ, triển khai, và làm giao diện khi cần.",
+    "seeWork": "Xem dự án",
+    "cv": "Tải CV",
+    "portrait": "Ảnh chân dung Nguyễn Lam Trường"
+  },
+  "work": {
+    "title": "Dự án",
+    "company": "Dự án công ty",
+    "personal": "Dự án cá nhân",
+    "role": "Phần mình làm",
+    "visit": "Xem trang {{name}}",
+    "moreCompany": "Xem {{count}} dự án công ty khác từ 2023 đến nay",
+    "morePersonal": "Xem {{count}} dự án cá nhân khác",
+    "links": "Chơi từng game"
+  },
+  "skills": {
+    "title": "Kỹ năng",
+    "backend": "Backend",
+    "frontend": "Frontend",
+    "data": "Dữ liệu",
+    "delivery": "Máy chủ và triển khai",
+    "payments": "Thanh toán",
+    "shipping": "Vận chuyển"
+  },
+  "education": {
+    "title": "Học vấn và ghi nhận"
+  },
+  "contact": {
+    "title": "Liên hệ",
+    "intro": "Bạn có dự án cần trao đổi? Gửi email hoặc nhắn qua form này.",
+    "name": "Họ và tên",
+    "email": "Email của bạn",
+    "subject": "Chủ đề",
+    "message": "Nội dung",
+    "send": "Gửi tin nhắn",
+    "sending": "Đang gửi…",
+    "success": "Đã gửi tin nhắn. Mình sẽ trả lời qua email của bạn.",
+    "error": "Chưa gửi được tin nhắn. Bạn thử lại hoặc gửi email trực tiếp nhé."
   }
-  
+}

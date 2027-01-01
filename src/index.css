@@ -1,3 +1,66 @@
+@import "./fonts.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  /* Bảng màu lấy từ ảnh chân dung: phông xám lạnh, vest xanh đen, huy hiệu xanh lá */
+  :root {
+    color-scheme: light;
+    --paper: 247 248 250;
+    --ink: 18 22 31;
+    --muted: 86 94 108;
+    --line: 218 222 229;
+    --accent: 15 107 78;
+    --hero-center: #d8dbe2;
+    --hero-middle: #d2d5dd;
+    --hero-edge: #b9c2c9;
+  }
+
+  .dark {
+    color-scheme: dark;
+    --paper: 15 18 25;
+    --ink: 236 239 244;
+    --muted: 151 160 175;
+    --line: 41 48 60;
+    --accent: 122 211 174;
+    --hero-center: #566374;
+    --hero-middle: #343d4a;
+    --hero-edge: #1a1f29;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 3.5rem;
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  .hero {
+    background: radial-gradient(80% 110% at 74% 62%, var(--hero-center) 0%, var(--hero-middle) 45%, var(--hero-edge) 100%);
+  }
+
+  .field {
+    @apply w-full rounded-md border border-muted/50 bg-transparent px-4 py-3 text-ink placeholder:text-muted/80 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent;
+  }
+
+  .text-link {
+    @apply font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:decoration-accent;
+  }
+}
