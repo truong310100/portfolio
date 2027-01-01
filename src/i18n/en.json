@@ -1,5 +1,10 @@
 {
+  "seo": {
+    "title": "Nguyen Lam Truong, Backend Engineer in Ho Chi Minh City",
+    "description": "Backend Engineer and Head of AI and Data at HungHau Holdings. I build e-commerce, CRM, payment and data systems with Node.js and Go."
+  },
   "nav": {
+    "experience": "Experience",
     "work": "Work",
     "skills": "Skills",
     "education": "Education",
@@ -7,17 +12,26 @@
     "main": "Main navigation"
   },
   "controls": {
-    "toDark": "Switch to dark background",
-    "toLight": "Switch to light background",
+    "theme": "Theme: {{name}}",
     "language": "Chuyển sang tiếng Việt",
     "skip": "Skip to content"
   },
+  "themes": {
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark"
+  },
   "hero": {
     "role": "Backend engineer in Ho Chi Minh City",
+    "position": "Head of AI and Data, HungHau Holdings",
     "intro": "Since 2023 I have been building the core of e-commerce, CRM, event and data systems: APIs, payments, queues and permissions. I also set up the servers, run deployments, and build the interface when needed.",
     "seeWork": "See my work",
     "cv": "Download CV",
     "portrait": "Portrait of Nguyen Lam Truong"
+  },
+  "experience": {
+    "title": "Experience",
+    "company": "HungHau Holdings, since 2023"
   },
   "work": {
     "title": "Projects",
@@ -27,7 +41,12 @@
     "visit": "Visit {{name}}",
     "moreCompany": "See {{count}} more company projects since 2023",
     "morePersonal": "See {{count}} more personal projects",
-    "links": "Play each game"
+    "links": "Play each game",
+    "previous": "Previous project",
+    "next": "Next project",
+    "tech": "Technologies",
+    "play": "Play the project slideshow",
+    "pause": "Pause the project slideshow"
   },
   "skills": {
     "title": "Skills",

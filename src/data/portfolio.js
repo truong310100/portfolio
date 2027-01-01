@@ -1,3 +1,5 @@
+import { FiCode, FiCpu, FiMonitor } from "react-icons/fi";
+import { SiFacebook, SiGithub, SiInstagram } from "react-icons/si";
 import cv from "../assets/NguyenLamTruong-CV.pdf";
 import culao from "../assets/projects/culao.webp";
 import events from "../assets/projects/events.webp";
@@ -12,10 +14,46 @@ export const profile = {
   name: { vi: "Nguyễn Lam Trường", en: "Nguyen Lam Truong" },
   email: "truong310100@gmail.com",
   github: "https://github.com/truong310100",
-  facebook: "https://www.facebook.com/Nguyenlamtruong/",
-  instagram: "https://www.instagram.com/nltruong3101/",
+  socials: [
+    { name: "GitHub", icon: SiGithub, link: "https://github.com/truong310100" },
+    { name: "Facebook", icon: SiFacebook, color: "#0866FF", link: "https://www.facebook.com/Nguyenlamtruong/" },
+    { name: "Instagram", icon: SiInstagram, color: "#E4405F", link: "https://www.instagram.com/nltruong3101/" },
+  ],
   cv,
 };
+
+export const experience = [
+  {
+    icon: FiCpu,
+    role: { vi: "Trưởng phòng", en: "Head of Department" },
+    department: { vi: "Ban AI và Dữ liệu", en: "AI and Data Department" },
+    time: { vi: "11/2026 đến nay", en: "Nov 2026 to now" },
+    summary: {
+      vi: "Xây nền tảng AI và dữ liệu của tập đoàn: gom dữ liệu từ nhiều hệ thống, báo cáo, phân quyền và kết nối trợ lý AI.",
+      en: "Building the group's AI and data platform: gathering data from many systems, reporting, permissions and AI assistants.",
+    },
+  },
+  {
+    icon: FiCode,
+    role: { vi: "Chuyên viên", en: "Specialist" },
+    department: { vi: "Ban Phát triển phần mềm", en: "Software Development Department" },
+    time: { vi: "2025 – 09/2026", en: "2025 – Sep 2026" },
+    summary: {
+      vi: "Phát triển sàn thương mại điện tử myU, CRM, hệ thống email và hệ thống sự kiện, đồng thời quản lý máy chủ và triển khai.",
+      en: "Developed the myU marketplace, the CRM, and the email and event platforms, and managed servers and deployments.",
+    },
+  },
+  {
+    icon: FiMonitor,
+    role: { vi: "Nhân viên", en: "Staff" },
+    department: { vi: "Ban Chuyển đổi số", en: "Digital Transformation Department" },
+    time: "2023 – 2024",
+    summary: {
+      vi: "Xây công cụ cho trường đại học và tập đoàn: form xét tuyển, đăng ký sự kiện, check-in bằng mã vạch và bình chọn.",
+      en: "Built tools for the university and the group: admission forms, event registration, barcode check-in and voting.",
+    },
+  },
+];
 
 const companyProjects = [
   {
@@ -32,14 +70,14 @@ const companyProjects = [
       { vi: "Thanh toán qua ZaloPay và mã QR Sacombank, từ tạo giao dịch đến nhận kết quả từ ngân hàng", en: "ZaloPay and Sacombank QR payments, from creating the transaction to handling the bank's callback" },
       { vi: "Tính phí và tạo vận đơn GHN, Viettel Post cho đơn hàng từ nhiều gian hàng", en: "GHN and Viettel Post rates and shipments for orders spanning several shops" },
       { vi: "Phần mềm bán hàng tại quầy, làm từ dòng code đầu tiên", en: "The point of sale, built from the first line of code" },
-      { vi: "Thu học phí, xét học bổng và nhập học trực tuyến", en: "Online tuition payment, scholarships and enrolment" },
-      { vi: "Ví điểm thưởng, voucher và nạp game", en: "Reward wallet, vouchers and game top-ups" },
+      { vi: "Thu học phí, xét học bổng, ví điểm thưởng, voucher và nạp game", en: "Tuition payment, scholarships, reward wallet, vouchers and game top-ups" },
       { vi: "Quản lý máy chủ, chạy dịch vụ bằng PM2, giám sát bằng Prometheus và Grafana", en: "Managed the servers, with PM2 running the services and Prometheus and Grafana monitoring them" },
     ],
-    tech: "Node.js, React, MySQL, Redis, Elasticsearch, PM2, Grafana",
+    tech: ["Node.js", "React", "MySQL", "Redis", "Elasticsearch", "PM2", "Grafana"],
   },
   {
     title: { vi: "Nền tảng AI và dữ liệu", en: "AI and data platform" },
+    shortTitle: { vi: "AI và dữ liệu", en: "AI and data" },
     time: { vi: "2026 đến nay", en: "2026 to now" },
     description: {
       vi: "Cổng dữ liệu nội bộ của tập đoàn: gom dữ liệu từ nhiều hệ thống, dựng báo cáo và cho AI truy vấn.",
@@ -52,10 +90,11 @@ const companyProjects = [
       { vi: "Phân quyền dữ liệu theo dự án và cây tổ chức", en: "Data permissions by project and organization tree" },
       { vi: "Kết nối trợ lý AI qua máy chủ MCP", en: "AI assistant access through an MCP server" },
     ],
-    tech: "Go, Next.js, SQL Server, Redis, MCP",
+    tech: ["Go", "Next.js", "SQL Server", "Redis", "MCP"],
   },
   {
     title: { vi: "CRM chăm sóc khách hàng", en: "Customer care CRM" },
+    shortTitle: { vi: "CRM", en: "CRM" },
     time: { vi: "2025 đến nay", en: "2025 to now" },
     description: {
       vi: "Hệ thống nội bộ của tập đoàn để quản lý khách hàng, cơ hội bán hàng và yêu cầu hỗ trợ trên nhiều kênh.",
@@ -69,10 +108,11 @@ const companyProjects = [
       { vi: "Phân quyền theo vai trò và báo cáo tùy chỉnh", en: "Role-based permissions and custom reports" },
       { vi: "Triển khai bằng Docker Swarm và GitLab CI", en: "Deployment with Docker Swarm and GitLab CI" },
     ],
-    tech: "Node.js, React, SQL Server, Redis, BullMQ, Docker Swarm",
+    tech: ["Node.js", "React", "SQL Server", "Redis", "BullMQ", "Docker Swarm"],
   },
   {
     title: { vi: "Hệ thống gửi email hàng loạt", en: "Bulk email platform" },
+    shortTitle: { vi: "Email hàng loạt", en: "Bulk email" },
     time: "2025 – 2026",
     description: {
       vi: "Hệ thống nội bộ để các đơn vị soạn mẫu, gửi email theo danh sách và theo dõi kết quả, kết nối với CRM.",
@@ -84,10 +124,11 @@ const companyProjects = [
       { vi: "Dịch vụ Go nhận kết quả gửi từ SendGrid để làm báo cáo", en: "A Go service that receives SendGrid delivery events for reporting" },
       { vi: "Phân quyền theo vai trò và dự án", en: "Permissions by role and project" },
     ],
-    tech: "Node.js, React, MySQL, Go, SendGrid",
+    tech: ["Node.js", "React", "MySQL", "Go", "SendGrid"],
   },
   {
     title: { vi: "Hệ thống sự kiện cho trường đại học", en: "University event platform" },
+    shortTitle: { vi: "Sự kiện", en: "Events" },
     time: "2025 – 2026",
     image: events,
     description: {
@@ -101,7 +142,7 @@ const companyProjects = [
       { vi: "Trình thiết kế vé kéo thả và máy quét check-in", en: "Built a drag-and-drop ticket designer and check-in scanner" },
       { vi: "Dựng hạ tầng Docker Swarm, Nginx và GitLab CI, tự quay về bản cũ khi cập nhật lỗi", en: "Set up Docker Swarm, Nginx and GitLab CI, with automatic rollback when an update fails" },
     ],
-    tech: "Next.js, TypeScript, Redis, BullMQ, Docker Swarm, Nginx",
+    tech: ["Next.js", "TypeScript", "Redis", "BullMQ", "Docker Swarm", "Nginx"],
   },
 ];
 
@@ -112,16 +153,11 @@ const personalProjects = [
     link: "https://konnit.com/",
     image: konnit,
     description: {
-      vi: "Nền tảng thể thao và hoạt động cho trẻ em Việt Nam, phát triển cùng một lập trình viên khác.",
-      en: "A sports and activities platform for children in Vietnam, built with one other developer.",
+      vi: "Nền tảng thể thao và hoạt động cho trẻ em Việt Nam.",
+      en: "A sports and activities platform for children in Vietnam.",
     },
-    contributions: [
-      { vi: "Xây trang quản trị, khu sự kiện và khu trò chơi", en: "Built the admin, events and games apps" },
-      { vi: "Làm luồng vé, voucher và thanh toán", en: "Built the ticket, voucher and payment flows" },
-      { vi: "Ghi nhật ký quản trị và khôi phục dữ liệu đã xóa", en: "Added an admin audit log with restore for deleted data" },
-      { vi: "Cấu hình máy chủ, Docker, Nginx, SSL, DNS và triển khai tự động", en: "Set up the server, Docker, Nginx, SSL, DNS and automated deployment" },
-    ],
-    tech: "Next.js, TypeScript, Express, PostgreSQL, Docker",
+    scope: { vi: "Toàn bộ", en: "Everything" },
+    tech: ["Next.js", "TypeScript", "Express", "PostgreSQL", "Docker", "Nginx"],
   },
   {
     title: { vi: "Cù Lao Thới Sơn", en: "Thoi Son Island" },
@@ -132,12 +168,8 @@ const personalProjects = [
       vi: "Website đặt tour du lịch sinh thái, mình làm trọn từ giao diện đến trang quản trị.",
       en: "An eco-tour booking site that I built end to end, from the interface to the admin.",
     },
-    contributions: [
-      { vi: "Đặt tour, thanh toán và theo dõi giao dịch", en: "Tour booking, payment and transaction tracking" },
-      { vi: "Nhiều ngôn ngữ, quản lý ngay trong trang quản trị", en: "Multiple languages, managed from the admin" },
-      { vi: "Cấu hình máy chủ, tên miền, SSL và chạy ứng dụng bằng PM2", en: "Set up the server, domain and SSL, with PM2 running the app" },
-    ],
-    tech: "Next.js, TypeScript, MySQL, PM2, Nginx",
+    scope: { vi: "Toàn bộ", en: "Everything" },
+    tech: ["Next.js", "TypeScript", "MySQL", "PM2", "Nginx"],
   },
   {
     title: "myt.vn",
@@ -148,12 +180,8 @@ const personalProjects = [
       vi: "Hơn 100 công cụ online miễn phí cho mã QR, PDF, ảnh và văn bản. Đây là sản phẩm riêng của mình.",
       en: "More than 100 free online tools for QR codes, PDFs, images and text. This is my own product.",
     },
-    contributions: [
-      { vi: "Làm toàn bộ giao diện và backend", en: "Built the whole interface and backend" },
-      { vi: "Tự vận hành máy chủ với Docker và Caddy, tên miền và DNS qua Cloudflare", en: "Run the server with Docker and Caddy, with the domain and DNS on Cloudflare" },
-      { vi: "Tự động kiểm tra và triển khai mỗi lần cập nhật", en: "Automated testing and deployment for every update" },
-    ],
-    tech: "Next.js, TypeScript, Go, Docker",
+    scope: { vi: "Toàn bộ", en: "Everything" },
+    tech: ["Next.js", "TypeScript", "Go", "Docker", "Caddy", "Cloudflare"],
   },
   {
     title: "MYT Games",
@@ -164,11 +192,7 @@ const personalProjects = [
       vi: "Bộ 10 game do mình làm, chơi miễn phí ngay trên trình duyệt: từ đối kháng, MOBA, bắn súng, đua xe đến giải đố.",
       en: "Ten games I made, free to play in the browser: fighting, MOBA, shooting, racing, puzzles and more.",
     },
-    contributions: [
-      { vi: "Smash Combat: tối đa 8 người, quét mã QR để biến điện thoại thành tay cầm", en: "Smash Combat: up to 8 players, scan a QR code to turn a phone into a controller" },
-      { vi: "Tower Combat: MOBA 5v5, chơi với bạn bè hoặc bot", en: "Tower Combat: a 5v5 MOBA, with friends or bots" },
-      { vi: "Backend Go cho đăng nhập, lưu tiến trình và chơi nhiều người", en: "Go backend for sign-in, saved progress and multiplayer" },
-    ],
+    scope: { vi: "Toàn bộ", en: "Everything" },
     links: [
       { name: "Hủ Tiếu Gõ", link: "https://games-myt.pages.dev/games/hutieugo/" },
       { name: "SkyWing", link: "https://games-myt.pages.dev/games/skywing/" },
@@ -181,7 +205,7 @@ const personalProjects = [
       { name: "Turbo Combat", link: "https://games-myt.pages.dev/games/turbo/" },
       { name: "Wing Combat", link: "https://games-myt.pages.dev/games/wing/" },
     ],
-    tech: "Godot, Go, TypeScript, WebSocket, Blender",
+    tech: ["Godot", "Go", "TypeScript", "WebSocket", "Blender"],
   },
 ];
 
@@ -255,18 +279,12 @@ export const projectGroups = [
 ];
 
 export const skills = [
-  { group: "backend", items: "Node.js (Express, Koa, Sequelize), Go (chi, GORM), Python (FastAPI)" },
-  {
-    group: "delivery",
-    items: {
-      vi: "Docker, Docker Swarm, PM2, Nginx, Caddy, SSL, tên miền và DNS, GitLab CI, GitHub Actions, AWS (S3, CloudFront), Prometheus, Grafana",
-      en: "Docker, Docker Swarm, PM2, Nginx, Caddy, SSL, domains and DNS, GitLab CI, GitHub Actions, AWS (S3, CloudFront), Prometheus, Grafana",
-    },
-  },
-  { group: "data", items: "MySQL, PostgreSQL, SQL Server, MongoDB, Redis" },
-  { group: "frontend", items: "React, Next.js, TypeScript, Tailwind CSS, Material UI" },
-  { group: "payments", items: "VNPAY, MoMo, ZaloPay, Sacombank QR" },
-  { group: "shipping", items: "GHN, Viettel Post, Grab Express" },
+  { group: "backend", items: ["Node.js", "Express", "Koa", "Sequelize", "Go", "Python", "FastAPI"] },
+  { group: "delivery", items: ["Docker", "Docker Swarm", "PM2", "Nginx", "Caddy", "Let's Encrypt SSL", "Cloudflare", "GitLab CI", "GitHub Actions", "AWS", "Prometheus", "Grafana"] },
+  { group: "data", items: ["MySQL", "PostgreSQL", "SQL Server", "MongoDB", "Redis", "Elasticsearch"] },
+  { group: "frontend", items: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Material UI"] },
+  { group: "payments", items: ["VNPAY", "MoMo", "ZaloPay", "Sacombank QR"] },
+  { group: "shipping", items: ["GHN", "Viettel Post", "Grab Express"] },
 ];
 
 export const education = [
@@ -294,5 +312,12 @@ export const education = [
     title: { vi: "Top 10 cá nhân tiêu biểu", en: "Top 10 outstanding individuals" },
     place: "HungHau Holdings",
     time: "2024",
+    isAward: true,
+  },
+  {
+    title: { vi: "Cá nhân tiên tiến của năm", en: "Advanced Individual of the Year" },
+    place: "HungHau Holdings",
+    time: "2025",
+    isAward: true,
   },
 ];
