@@ -5,14 +5,14 @@
 <title>Nguyen Lam Truong, Backend Engineer</title>
 <!-- Nguồn của src/assets/NguyenLamTruong-CV.pdf. Sửa xong chạy: npm run templates -->
 <style>
-  @page { size: A4; margin: 14mm 16mm; }
+  @page { size: A4; margin: 12mm 16mm; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font: 9.6pt/1.5 "Helvetica Neue", Arial, sans-serif; color: #1e293b; -webkit-print-color-adjust: exact; }
   a { color: inherit; text-decoration: none; }
   h1 { font-size: 25pt; line-height: 1.15; font-weight: 900; color: #0f172a; }
   .role { margin-top: 1mm; font-size: 12pt; font-weight: 700; color: #b85008; }
   .contact { display: flex; flex-wrap: wrap; gap: 0 4mm; margin-top: 2mm; font-size: 9pt; color: #546176; }
-  h2 { margin: 6mm 0 2.5mm; padding-bottom: 1mm; border-bottom: 1.5pt solid #f6821f; font-size: 11.5pt; font-weight: 800; color: #0f172a; break-after: avoid; }
+  h2 { margin: 5mm 0 2.5mm; padding-bottom: 1mm; border-bottom: 1.5pt solid #f6821f; font-size: 11.5pt; font-weight: 800; color: #0f172a; break-after: avoid; }
   h3 { font-size: 10.5pt; font-weight: 700; color: #0f172a; }
   h4 { font-size: 9.8pt; font-weight: 700; color: #0f172a; }
   .row { display: flex; align-items: baseline; justify-content: space-between; gap: 6mm; break-after: avoid; }
@@ -21,13 +21,14 @@
   .company { margin-bottom: 2mm; font-weight: 600; break-after: avoid; }
   .job + .job { margin-top: 4.5mm; }
   .project { margin-top: 2.5mm; break-inside: avoid; }
-  ul { padding-left: 4.5mm; }
+  ul { padding-left: 4.5mm; break-inside: avoid; }
   li { margin-top: 0.5mm; }
   li::marker { color: #f6821f; }
   .tech { margin-top: 0.7mm; font-size: 8.8pt; color: #546176; }
   .skills { display: grid; grid-template-columns: 36mm 1fr; gap: 1.2mm 4mm; }
   .skills dt { font-weight: 700; color: #0f172a; }
   .line { margin-top: 1.5mm; break-inside: avoid; }
+  h4 .as { margin-left: 8px; font-weight: 400; }
 </style>
 </head>
 <body>
@@ -45,7 +46,7 @@
 
 <section>
   <h2>Summary</h2>
-  <p>Backend engineer building e-commerce, CRM, event and data systems at HungHau Holdings since 2023: RESTful APIs, microservices, payments, queues and permissions, mostly in Node.js and Go. I also handle DevOps: servers, CI/CD and monitoring, and build the interface when needed. I now lead the AI and Data department.</p>
+  <p>Backend engineer building e-commerce, CRM and data platforms for businesses and universities in Node.js and Go. Focused on RESTful API design, microservices, payment integration, message queues and DevOps (servers, CI/CD, monitoring). Currently Head of AI and Data at HungHau Holdings.</p>
 </section>
 
 <section>
@@ -54,13 +55,13 @@
   <div class="job">
     <div class="row"><h3>Head of Department, AI and Data</h3><span class="time">Nov 2026 – Present</span></div>
     <div class="project">
-      <h4>AI and data platform</h4>
-      <p class="sub">Internal portal that gathers data from many systems, builds reports and lets AI query them. Started in 2026.</p>
+      <h4>AI and data platform <span class="as">Backend Developer</span></h4>
+      <p class="sub">Internal platform that centralizes data from the group's systems for reporting and AI queries.</p>
       <ul>
-        <li>Main developer of the Go backend</li>
-        <li>Self-service dashboards with more than 40 chart types</li>
-        <li>Workflow engine that loads data on schedules and webhooks</li>
-        <li>Data permissions by project and organization tree; AI assistant access through an MCP server</li>
+        <li>Developed the Go backend for the dashboard and report builder</li>
+        <li>Built a workflow engine that loads data on schedules and webhooks</li>
+        <li>Designed data permissions by project and organization tree</li>
+        <li>Built an MCP server that gives AI assistants access to the data</li>
       </ul>
       <p class="tech">Go, Next.js, SQL Server, Redis, MCP</p>
     </div>
@@ -69,39 +70,43 @@
   <div class="job">
     <div class="row"><h3>Specialist, Software Development</h3><span class="time">2025 – Sep 2026</span></div>
     <div class="project">
-      <h4><a href="https://myu.vn">myU, multi-vendor marketplace (myu.vn)</a></h4>
+      <h4><a href="https://myu.vn">myU, multi-vendor marketplace (myu.vn)</a> <span class="as">Full-stack Developer, DevOps</span></h4>
+      <p class="sub">HungHau group's multi-vendor e-commerce platform for online shopping, in-store sales and tuition payment.</p>
       <ul>
-        <li>Main developer, with about 90% of commits on the storefront, admin and point of sale</li>
-        <li>ZaloPay and Sacombank QR payments, from creating the transaction to handling the bank's callback</li>
-        <li>GHN and Viettel Post rates and shipments for orders spanning several shops</li>
-        <li>Tuition payment, scholarships, reward wallet, vouchers and game top-ups</li>
-        <li>Managed the servers, with PM2 running the services and Prometheus and Grafana monitoring them</li>
+        <li>Developed the storefront, admin and point of sale</li>
+        <li>Integrated ZaloPay and Sacombank QR payments, including bank callbacks</li>
+        <li>Integrated GHN and Viettel Post to quote and create shipments for multi-vendor orders</li>
+        <li>Built tuition payment, scholarship review, reward wallet and voucher features</li>
+        <li>Administered the servers, ran services with PM2 and monitored them with Prometheus and Grafana</li>
       </ul>
       <p class="tech">Node.js, React, MySQL, Redis, Elasticsearch, PM2, Grafana</p>
     </div>
     <div class="project">
-      <h4>Customer care CRM</h4>
+      <h4>Customer care CRM <span class="as">Full-stack Developer, DevOps</span></h4>
       <ul>
-        <li>Main developer, with more than 95% of commits</li>
-        <li>Real-time support ticket queue; phone calls, chat, email and Zalo messages inside the CRM</li>
-        <li>Drag-and-drop workflow automation, role-based permissions and custom reports</li>
+        <li>Built a support ticket queue with real-time updates</li>
+        <li>Integrated phone calls, chat, email and Zalo into the CRM</li>
+        <li>Developed drag-and-drop workflow automation, role-based permissions and custom reports</li>
+        <li>Deployed the system with Docker Swarm and GitLab CI</li>
       </ul>
       <p class="tech">Node.js, React, SQL Server, Redis, BullMQ, Docker Swarm, GitLab CI</p>
     </div>
     <div class="project">
-      <h4>University event platform</h4>
+      <h4>University event platform <span class="as">Full-stack Developer, DevOps</span></h4>
       <ul>
-        <li>Reserved seats in Redis so events never overbook during sign-up rushes; queued emails</li>
-        <li>Form builder, drag-and-drop ticket designer and QR check-in scanner</li>
-        <li>Docker Swarm, Nginx and GitLab CI, with automatic rollback when an update fails</li>
+        <li>Built seat reservation in Redis to prevent overbooking under concurrent sign-ups</li>
+        <li>Moved email delivery to a BullMQ queue, separate from the registration flow</li>
+        <li>Developed the form builder, drag-and-drop ticket designer and check-in scanner</li>
+        <li>Set up Docker Swarm, Nginx and GitLab CI with automatic rollback on failed updates</li>
       </ul>
       <p class="tech">Next.js, TypeScript, Redis, BullMQ, Docker Swarm, Nginx</p>
     </div>
     <div class="project">
-      <h4>Bulk email platform</h4>
+      <h4>Bulk email platform <span class="as">Full-stack Developer</span></h4>
       <ul>
-        <li>Built the whole interface and backend: batched and scheduled sending that can be paused and resumed</li>
-        <li>Go service that receives SendGrid delivery events for reporting</li>
+        <li>Developed batched and scheduled sending with pause and resume</li>
+        <li>Built a Go service that receives SendGrid delivery events for reporting</li>
+        <li>Designed permissions by role and project</li>
       </ul>
       <p class="tech">Node.js, React, MySQL, Go, SendGrid</p>
     </div>
@@ -110,19 +115,19 @@
   <div class="job">
     <div class="row"><h3>Staff, Digital Transformation</h3><span class="time">2023 – 2024</span></div>
     <ul>
-      <li>Admission forms that each institution can customize, and barcode check-in for candidates</li>
-      <li>Event registration and check-in, and a scoring site for the company's 2024 team building</li>
-      <li>AI chatbot for Van Hien University, and Bizfly CRM connected to the Facebook fanpages</li>
+      <li>Developed admission forms that each institution can customize, and barcode check-in for candidates</li>
+      <li>Developed event registration, check-in and a scoring site for the company's 2024 team building</li>
+      <li>Integrated an AI chatbot for Van Hien University and connected Bizfly CRM to the Facebook fanpages</li>
     </ul>
   </div>
 </section>
 
 <section>
   <h2>Personal projects</h2>
-  <div class="line"><div class="row"><h4><a href="https://myt.vn">myt.vn</a></h4><span class="time">2026</span></div><p>More than 100 free online tools for QR codes, PDFs, images and text. My own product, end to end. <span class="tech">Next.js, Go, Docker, Caddy, Cloudflare</span></p></div>
-  <div class="line"><div class="row"><h4><a href="https://games-myt.pages.dev/">MYT Games (games-myt.pages.dev)</a></h4><span class="time">2026 – Present</span></div><p>Ten browser games, several of them multiplayer, with a Go backend for sign-in and saved progress. <span class="tech">Godot, Go, TypeScript, WebSocket</span></p></div>
-  <div class="line"><div class="row"><h4><a href="https://konnit.com/">Konnit (konnit.com)</a></h4><span class="time">2026</span></div><p>Sports and activities platform for children in Vietnam, built end to end. <span class="tech">Next.js, Express, PostgreSQL, Docker, Nginx</span></p></div>
-  <div class="line"><div class="row"><h4><a href="https://dulichthoison.vn/">Thoi Son Island (dulichthoison.vn)</a></h4><span class="time">2025 – 2026</span></div><p>Eco-tour booking site with payment and a multilingual admin, built end to end. <span class="tech">Next.js, MySQL, PM2, Nginx</span></p></div>
+  <div class="line"><div class="row"><h4><a href="https://myt.vn">myt.vn</a></h4><span class="time">2026</span></div><p>Free online tools for QR codes, PDFs, images and text. <span class="tech">Next.js, Go, Docker, Caddy, Cloudflare</span></p></div>
+  <div class="line"><div class="row"><h4><a href="https://games-myt.pages.dev/">MYT Games (games-myt.pages.dev)</a></h4><span class="time">2026 – Present</span></div><p>Browser games with multiplayer and a Go backend for sign-in and saved progress. <span class="tech">Godot, Go, TypeScript, WebSocket</span></p></div>
+  <div class="line"><div class="row"><h4><a href="https://konnit.com/">Konnit (konnit.com)</a></h4><span class="time">2026</span></div><p>Sports and activities platform for children in Vietnam. <span class="tech">Next.js, Express, PostgreSQL, Docker, Nginx</span></p></div>
+  <div class="line"><div class="row"><h4><a href="https://dulichthoison.vn/">Thoi Son Island (dulichthoison.vn)</a></h4><span class="time">2025 – 2026</span></div><p>Eco-tour booking site with payment and a multilingual admin. <span class="tech">Next.js, MySQL, PM2, Nginx</span></p></div>
 </section>
 
 <section>

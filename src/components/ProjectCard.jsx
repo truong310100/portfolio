@@ -33,39 +33,44 @@ const ProjectLinks = ({ links }) => {
 };
 
 const Contributions = ({ items }) => {
-  const pick = useLocalized();
-  return (
-    <ul className="mt-2 list-disc space-y-1.5 pl-5 leading-relaxed text-muted marker:text-accent">
-      {items.map((item) => (
-        <li key={item.en}>{pick(item)}</li>
-      ))}
-    </ul>
-  );
-};
-
-/** Dự án cá nhân chỉ ghi phạm vi (scope) và công nghệ; dự án công ty liệt kê từng phần việc. */
-const ProjectScope = ({ project }) => {
   const { t } = useTranslation();
   const pick = useLocalized();
   return (
     <>
-      <p className="mt-2 text-lg text-muted">{pick(project.scope)}</p>
-      <p className="mt-6 font-semibold">{t("work.tech")}</p>
-      <TechList names={project.tech} size="lg" className="mt-3" />
+      <p className="mt-5 font-semibold">{t("work.contributions")}</p>
+      <ul className="mt-2 list-disc space-y-1.5 pl-5 leading-relaxed text-muted marker:text-accent">
+        {items.map((item) => (
+          <li key={item.en}>{pick(item)}</li>
+        ))}
+      </ul>
     </>
   );
 };
 
+const LargeTech = ({ names }) => {
+  const { t } = useTranslation();
+  return (
+    <>
+      <p className="mt-6 font-semibold">{t("work.tech")}</p>
+      <TechList names={names} size="lg" className="mt-3" />
+    </>
+  );
+};
+
+/** Dự án cá nhân chỉ ghi vai trò và công nghệ; dự án công ty có thêm danh sách công việc. */
 const ProjectDetails = ({ project, title }) => {
   const { t } = useTranslation();
+  const pick = useLocalized();
+  const { contributions, image, link, links, role, tech } = project;
   return (
     <div>
       <p className="font-semibold">{t("work.role")}</p>
-      {project.scope ? <ProjectScope project={project} /> : <Contributions items={project.contributions} />}
-      {project.links && <ProjectLinks links={project.links} />}
-      {project.image && !project.scope && <TechList names={project.tech} className="mt-5" />}
-      {project.link && (
-        <a {...external(project.link)} className="button group mt-6 h-11 px-6 text-sm">
+      <p className="mt-2 leading-relaxed text-muted">{pick(role)}</p>
+      {contributions ? <Contributions items={contributions} /> : <LargeTech names={tech} />}
+      {links && <ProjectLinks links={links} />}
+      {image && contributions && <TechList names={tech} className="mt-5" />}
+      {link && (
+        <a {...external(link)} className="button group mt-6 h-11 px-6 text-sm">
           {t("work.visit", { name: title })} <FiArrowUpRight aria-hidden className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
         </a>
       )}

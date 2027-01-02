@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Nguyen Lam Truong, Backend Engineer in Ho Chi Minh City",
-    "description": "Backend Engineer and Head of AI and Data at HungHau Holdings. I build e-commerce, CRM, payment and data systems with Node.js and Go."
+    "description": "Backend Engineer and Head of AI and Data at HungHau Holdings. Develops e-commerce, CRM, payment and data systems with Node.js and Go."
   },
   "nav": {
     "experience": "Experience",
@@ -24,7 +24,7 @@
   "hero": {
     "role": "Backend engineer in Ho Chi Minh City",
     "position": "Head of AI and Data, HungHau Holdings",
-    "intro": "Since 2023 I have been building the core of e-commerce, CRM, event and data systems: APIs, payments, queues and permissions. I also set up the servers, run deployments, and build the interface when needed.",
+    "intro": "I build e-commerce, CRM and data platforms for businesses and universities, with a focus on API design, payment integration, queues and infrastructure.",
     "seeWork": "See my work",
     "cv": "Download CV",
     "portrait": "Portrait of Nguyen Lam Truong"
@@ -37,7 +37,8 @@
     "title": "Projects",
     "company": "Company projects",
     "personal": "Personal projects",
-    "role": "What I did",
+    "role": "Role",
+    "contributions": "Key contributions",
     "visit": "Visit {{name}}",
     "moreCompany": "See {{count}} more company projects since 2023",
     "morePersonal": "See {{count}} more personal projects",
@@ -62,7 +63,7 @@
   },
   "contact": {
     "title": "Contact",
-    "intro": "Have a project to talk about? Email me or use this form.",
+    "intro": "Get in touch by email or with the form below.",
     "name": "Full name",
     "email": "Your email",
     "subject": "Subject",

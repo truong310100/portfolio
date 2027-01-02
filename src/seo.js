@@ -84,14 +84,14 @@ ${LANGUAGES.map((language) => `  <url>\n    <loc>${pageUrl(language)}</loc>\n   
 `;
 
 const english = (value) => localize(value, "en");
-const projectSection = ({ title, time, link, description, contributions = [], scope, tech }) =>
+const projectSection = ({ title, time, link, description, role, contributions = [], tech }) =>
   [
     `### ${english(title)} (${english(time)})`,
     "",
     english(description),
     "",
+    role && `- Role: ${english(role)}`,
     ...contributions.map((item) => `- ${english(item)}`),
-    scope && `- My part: ${english(scope)}`,
     `- Technologies: ${tech.join(", ")}`,
     link && `- Website: ${link}`,
   ].filter((line) => line !== undefined && line !== false).join("\n");

@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Nguyễn Lam Trường, Backend Engineer tại TP. Hồ Chí Minh",
-    "description": "Backend Engineer, Trưởng phòng AI và Dữ liệu tại HungHau Holdings. Xây hệ thống thương mại điện tử, CRM, thanh toán và dữ liệu bằng Node.js và Go."
+    "description": "Backend Engineer, Trưởng phòng AI và Dữ liệu tại HungHau Holdings. Phát triển hệ thống thương mại điện tử, CRM, thanh toán và dữ liệu bằng Node.js và Go."
   },
   "nav": {
     "experience": "Kinh nghiệm",
@@ -24,7 +24,7 @@
   "hero": {
     "role": "Backend Engineer tại TP. Hồ Chí Minh",
     "position": "Trưởng phòng, Ban AI và Dữ liệu, HungHau Holdings",
-    "intro": "Từ năm 2023, mình xây phần lõi cho các hệ thống thương mại điện tử, CRM, sự kiện và dữ liệu: API, thanh toán, hàng đợi, phân quyền. Mình cũng tự dựng máy chủ, triển khai, và làm giao diện khi cần.",
+    "intro": "Xây dựng hệ thống thương mại điện tử, CRM và nền tảng dữ liệu cho doanh nghiệp và trường đại học. Tập trung vào thiết kế API, tích hợp thanh toán, xử lý hàng đợi và vận hành hạ tầng.",
     "seeWork": "Xem dự án",
     "cv": "Tải CV",
     "portrait": "Ảnh chân dung Nguyễn Lam Trường"
@@ -37,7 +37,8 @@
     "title": "Dự án",
     "company": "Dự án công ty",
     "personal": "Dự án cá nhân",
-    "role": "Phần mình làm",
+    "role": "Vai trò",
+    "contributions": "Công việc chính",
     "visit": "Xem trang {{name}}",
     "moreCompany": "Xem {{count}} dự án công ty khác từ 2023 đến nay",
     "morePersonal": "Xem {{count}} dự án cá nhân khác",
@@ -62,7 +63,7 @@
   },
   "contact": {
     "title": "Liên hệ",
-    "intro": "Bạn có dự án cần trao đổi? Gửi email hoặc nhắn qua form này.",
+    "intro": "Trao đổi công việc qua email hoặc form bên dưới.",
     "name": "Họ và tên",
     "email": "Email của bạn",
     "subject": "Chủ đề",
