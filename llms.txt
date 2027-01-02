@@ -1,6 +1,6 @@
 # Nguyễn Lam Trường (Nguyen Lam Truong)
 
-> Backend Engineer and Head of AI and Data at HungHau Holdings. I build e-commerce, CRM, payment and data systems with Node.js and Go.
+> Backend Engineer and Head of AI and Data at HungHau Holdings. Develops e-commerce, CRM, payment and data systems with Node.js and Go.
 
 - Portfolio: https://truong310100.github.io/portfolio/ (Vietnamese), https://truong310100.github.io/portfolio/en/ (English)
 - Email: truong310100@gmail.com
@@ -10,67 +10,67 @@
 
 ## Experience at HungHau Holdings
 
-- **Head of Department, AI and Data Department** (Nov 2026 to now): Building the group's AI and data platform: gathering data from many systems, reporting, permissions and AI assistants.
-- **Specialist, Software Development Department** (2025 – Sep 2026): Developed the myU marketplace, the CRM, and the email and event platforms, and managed servers and deployments.
-- **Staff, Digital Transformation Department** (2023 – 2024): Built tools for the university and the group: admission forms, event registration, barcode check-in and voting.
+- **Head of Department, AI and Data Department** (Nov 2026 to now): Lead the development of the group's data platform, reporting and AI assistants.
+- **Specialist, Software Development Department** (2025 – Sep 2026): Developed the myU marketplace, CRM, email and event platforms. Managed servers, deployment and monitoring.
+- **Staff, Digital Transformation Department** (2023 – 2024): Developed admission, event registration, barcode check-in and voting applications for the university and the group.
 
 ## Company projects
 
 ### myU (2025 – 2026)
 
-HungHau group's e-commerce platform. I took a basic system, grew it into a multi-vendor marketplace and ran everything from code and database to servers. I then handed it over to the team as I moved into AI and data.
+HungHau group's multi-vendor e-commerce platform for online shopping, in-store sales and tuition payment.
 
-- Main developer, with about 90% of commits on the storefront, admin and point of sale
-- ZaloPay and Sacombank QR payments, from creating the transaction to handling the bank's callback
-- GHN and Viettel Post rates and shipments for orders spanning several shops
-- The point of sale, built from the first line of code
-- Tuition payment, scholarships, reward wallet, vouchers and game top-ups
-- Managed the servers, with PM2 running the services and Prometheus and Grafana monitoring them
+- Role: Full-stack Developer, DevOps
+- Developed the storefront, admin and point of sale.
+- Integrated ZaloPay and Sacombank QR payments, including bank callbacks.
+- Integrated GHN and Viettel Post to quote and create shipments for multi-vendor orders.
+- Built tuition payment, scholarship review, reward wallet and voucher features.
+- Administered the servers, ran services with PM2 and monitored them with Prometheus and Grafana.
 - Technologies: Node.js, React, MySQL, Redis, Elasticsearch, PM2, Grafana
 - Website: https://myu.vn
 
 ### AI and data platform (2026 to now)
 
-The group's internal data portal: it gathers data from many systems, builds reports and lets AI query them.
+Internal platform that centralizes data from the group's systems for reporting and AI queries.
 
-- Main developer of the Go backend
-- Self-service dashboards with more than 40 chart types
-- A workflow engine that loads data on schedules and webhooks
-- Data permissions by project and organization tree
-- AI assistant access through an MCP server
+- Role: Backend Developer
+- Developed the Go backend for the dashboard and report builder.
+- Built a workflow engine that loads data on schedules and webhooks.
+- Designed data permissions by project and organization tree.
+- Built an MCP server that gives AI assistants access to the data.
 - Technologies: Go, Next.js, SQL Server, Redis, MCP
 
 ### Customer care CRM (2025 to now)
 
-The group's internal system for customers, sales opportunities and support requests across several channels.
+Internal system for managing customers, sales opportunities and multi-channel support requests.
 
-- Main developer, with more than 95% of commits
-- Support ticket queue with real-time updates
-- Phone calls, chat, email and Zalo messages inside the CRM
-- Workflow automation on a drag-and-drop canvas
-- Role-based permissions and custom reports
-- Deployment with Docker Swarm and GitLab CI
+- Role: Full-stack Developer, DevOps
+- Built a support ticket queue with real-time updates.
+- Integrated phone calls, chat, email and Zalo into the CRM.
+- Developed workflow automation on a drag-and-drop canvas.
+- Designed role-based permissions and custom reports.
+- Deployed the system with Docker Swarm and GitLab CI.
 - Technologies: Node.js, React, SQL Server, Redis, BullMQ, Docker Swarm
 
 ### Bulk email platform (2025 – 2026)
 
-An internal system for units to design templates, email their lists and track results, connected to the CRM.
+Internal system for designing templates, emailing lists and tracking results, connected to the CRM.
 
-- Built the whole interface and backend
-- Batched and scheduled sending that can be paused and resumed
-- A Go service that receives SendGrid delivery events for reporting
-- Permissions by role and project
+- Role: Full-stack Developer
+- Developed batched and scheduled sending with pause and resume.
+- Built a Go service that receives SendGrid delivery events for reporting.
+- Designed permissions by role and project.
 - Technologies: Node.js, React, MySQL, Go, SendGrid
 
 ### University event platform (2025 – 2026)
 
-Students register, get e-tickets and check in by QR code for every university event.
+Platform for event registration, e-tickets and QR check-in for students.
 
-- Reserved seats in Redis so events never overbook during sign-up rushes
-- Queued emails so they never slow down registration
-- Built a form builder for registration, feedback and surveys at each event
-- Built a drag-and-drop ticket designer and check-in scanner
-- Set up Docker Swarm, Nginx and GitLab CI, with automatic rollback when an update fails
+- Role: Full-stack Developer, DevOps
+- Built seat reservation in Redis to prevent overbooking under concurrent sign-ups.
+- Moved email delivery to a BullMQ queue, separate from the registration flow.
+- Developed the form builder, drag-and-drop ticket designer and check-in scanner.
+- Set up Docker Swarm, Nginx and GitLab CI with automatic rollback on failed updates.
 - Technologies: Next.js, TypeScript, Redis, BullMQ, Docker Swarm, Nginx
 
 ## Personal projects
@@ -79,31 +79,31 @@ Students register, get e-tickets and check in by QR code for every university ev
 
 A sports and activities platform for children in Vietnam.
 
-- My part: Everything
+- Role: End-to-end development
 - Technologies: Next.js, TypeScript, Express, PostgreSQL, Docker, Nginx
 - Website: https://konnit.com/
 
 ### Thoi Son Island (2025 – 2026)
 
-An eco-tour booking site that I built end to end, from the interface to the admin.
+An eco-tourism website with tour booking, payment and multilingual content management.
 
-- My part: Everything
+- Role: End-to-end development
 - Technologies: Next.js, TypeScript, MySQL, PM2, Nginx
 - Website: https://dulichthoison.vn/
 
 ### myt.vn (2026)
 
-More than 100 free online tools for QR codes, PDFs, images and text. This is my own product.
+Free online tools for QR codes, PDFs, images and text.
 
-- My part: Everything
+- Role: End-to-end development
 - Technologies: Next.js, TypeScript, Go, Docker, Caddy, Cloudflare
 - Website: https://myt.vn
 
 ### MYT Games (2026 to now)
 
-Ten games I made, free to play in the browser: fighting, MOBA, shooting, racing, puzzles and more.
+Browser games across fighting, MOBA, shooting, racing and puzzle genres, with multiplayer modes.
 
-- My part: Everything
+- Role: End-to-end development
 - Technologies: Godot, Go, TypeScript, WebSocket, Blender
 - Website: https://games-myt.pages.dev/
 
